@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0A3B2E"/><stop offset="1" stop-color="#22A06B"/></linearGradient></defs>
+<rect width="1200" height="280" fill="url(#g)"/>
+<circle cx="1060" cy="30" r="150" fill="#ffffff" opacity="0.08"/>
+<circle cx="90" cy="270" r="110" fill="#ffffff" opacity="0.06"/>
+<text x="70" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="21" letter-spacing="6" fill="#ffffff" opacity="0.75">DEVRAJ RAISAL · PORTFOLIO PROJECT</text>
+<text x="66" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="700" fill="#ffffff">JobTrail</text>
+<text x="70" y="222" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#ffffff" opacity="0.92">A full stack job application tracker with accounts and a real API</text>
+</svg>

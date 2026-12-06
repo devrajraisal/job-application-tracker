@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.svg" alt="JobTrail banner" width="100%"></p>
+
 # JobTrail
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black) ![Express](https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![Auth](https://img.shields.io/badge/Auth-JWT-orange) ![Tests](https://img.shields.io/badge/Tests-Vitest%20%2B%20Supertest-6E9F18?logo=vitest&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green)
@@ -5,6 +7,11 @@
 A full stack job application tracker. Create an account, log every application you send, move it through wishlist, applied, interview, offer, and rejected, and see how your search is going.
 
 It is a portfolio project that covers the whole stack: a React front end, an Express API, a SQLite database, and token based authentication.
+
+
+## Why I built this
+
+I was applying to many roles myself and losing track in spreadsheets and inbox threads. JobTrail is the tracker I needed, so I built it properly, with accounts, an API and a real database.
 
 ## Features
 
@@ -126,5 +133,10 @@ MIT. See the `LICENSE` file.
 
 ---
 
+**More of my work:** [Orbixedge CRM](https://orbixedge.com/products/crm) · [ShopEase](https://github.com/devrajraisal/react-ecommerce-platform) · [JobTrail](https://github.com/devrajraisal/job-application-tracker) · [CampaignHQ](https://github.com/devrajraisal/campaignhq) · [TaskFlow](https://github.com/devrajraisal/kanban-task-manager) · [WeatherNow](https://github.com/devrajraisal/weather-dashboard-react)
+
+---
+
 **Built by [Devraj Raisal](https://devrajraisal.dev)** — Frontend Developer & React Specialist
 [LinkedIn](https://www.linkedin.com/in/devraj-raisal-208b53288) · [GitHub](https://github.com/devrajraisal) · [Portfolio](https://devrajraisal.dev)
+
